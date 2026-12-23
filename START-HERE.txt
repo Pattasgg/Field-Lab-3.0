@@ -1,0 +1,9 @@
+FIELDLAB 2.0 — START HERE
+
+pwa/                         Upload this folder's CONTENTS to HTTPS hosting for PWA installation.
+android/FieldLabAndroid/     Open this folder in Android Studio to build the native Android app.
+.github/workflows/           GitHub Actions workflow for automatic debug APK generation.
+
+For automated APK builds, upload the complete project ZIP contents to a GitHub repository, then open Actions > Build FieldLab Android APK > Run workflow. Download the FieldLab-2.0-debug-APK artifact after a successful run.
+
+See README.md for full instructions and limitations.
